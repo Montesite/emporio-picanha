@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.emporiopicanha.com.br/sitemap.xml
+Sitemap: https://emporiopicanha.com.br/sitemap.xml
